@@ -1,0 +1,166 @@
+{
+  "coaltit": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Cyprus_coal_tit_%28Periparus_ater_cypriotes%29.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/8/83/Periparus_ater_song_Slovakia.ogg"
+  },
+  "greattit": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Parus_major_m.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/3/35/Parus_major_youngs_in_nest_sample2.ogg"
+  },
+  "longtailedtit": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Aegithalos_caudatus_front-on_2.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/3/30/Aegithalos_caudatus_-_Long-tailed_Tit_-_XC114614.ogg"
+  },
+  "wren": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Common_chimpanzee_%28Pan_troglodytes_schweinfurthii%29_feeding.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Troglodytes_troglodytes_-_Eurasian_Wren_XC125791.ogg"
+  },
+  "songthrush": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Turdus_philomelos_MHNT_ZOO_2010_11_187_Courtalain.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/6/65/Turdus_philomelos_815.ogg"
+  },
+  "mistlethrush": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Turdus_viscivorus_Brych_y_coed.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Turdus_viscivorus_mistle_thrush.ogv"
+  },
+  "redwing": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Turdus_iliacus_coburni_MHNT.ZOO.2010.11.186.28.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Turdus_iliacus.ogg"
+  },
+  "goldcrest": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Goldcrest_1.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/1/16/Goldcrest_%28Regulus_regulus%29_%28W1CDR0001500_BD19%29.ogg"
+  },
+  "nuthatch": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Sitta_europaea_wildlife_3.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/5/58/Sitta_europaea_13.04.2020.ogv"
+  },
+  "greenfinch": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Chloris_chloris_%28profile%29.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/b/bf/XC181370_-_Groenling_-_Chloris_chloris_chloris.ogg"
+  },
+  "bullfinch": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Pyrrhula_pyrrhula_female_2.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Pyrrhula_pyrrhula.ogv"
+  },
+  "chaffinch": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Fringilla_coelebs_chaffinch_male_edit2.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Fringilla_coelebs_short.ogg"
+  },
+  "housesparrow": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/House_sparrow_male_in_Prospect_Park_%2853532%29.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Passer_domesticus_-_Haussperling.ogv"
+  },
+  "treesparrow": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/8/83/Passer_montanus.ogg"
+  },
+  "carrioncrow": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Carrion_crow_%28Corvus_corone%29_head.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Corvus_corone_subsong.ogg"
+  },
+  "magpie": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Madagascar_magpie-robin_%28Copsychus_albospecularis_pica%29_female.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Pica_pica.ogg"
+  },
+  "eurasianjay": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Garrulus_glandarius_1_Luc_Viatour.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a1/A_Garrulus_glandarius_imitating_a_cat.ogv"
+  },
+  "jackdaw": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/CROP._Corvus_monedula%2C_naakka%2C_Naantalin_hautausmaa%2C_Naantali%2C_8.11.2011..jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Corvus_monedula_calls.ogg"
+  },
+  "greatspottedwoodpecker": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Dendrocopos_major_juv_Vrhnika.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Buntspecht_%28Dendrocopos_major%29.ogv"
+  },
+  "herringgull": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Head_of_European_herring_gull_%28Larus_argentatus%29._Saint-Malo%2C_France.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Go%C3%A9land_argent%C3%A9_%28Larus_argentatus%29.ogv"
+  },
+  "blackheadedgull": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Chroicocephalus_ridibundus_2012a.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/2/28/Chroicocephalus_ridibundus_Oulu_20130506.ogv"
+  },
+  "rockdove": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Common_pigeon_at_Waterlow_Park%2C_London_01.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Columba_livia_forma_domestica_-_courtship_dance2.ogv"
+  },
+  "mallard": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Anas_platyrhynchos_male_female.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/6/69/Anas_platyrhynchos_-_Mallard_-_XC112828.ogg"
+  },
+  "sparrowhawk": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Accipiter_nisus_edit.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Accipiter_nisus.ogg"
+  },
+  "commonstarling": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Sturnus_vulgaris_-California-8.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Sturnus_vulgaris_juveniles_sound_recording.ogg"
+  },
+  "oystercatcher": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Austernfischer_Haematopus_ostralegus_Iceland_RB.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/8/86/Eurasian_Oystercatcher_%28Haematopus_ostralegus%29_%28W_HAEMATOPUS_OSTRALEGUS_R4_C7%29.ogg"
+  },
+  "moorhen": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Common_moorhen_%28Gallinula_chloropus%29_France.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Gallinula_chloropus_se_lavant.ogv"
+  },
+  "pheasant": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Phasianus_colchicus_MHNT_Skeleton.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/8/88/Phasianus_colchicus_-_Common_Pheasant_-_XC115583.ogg"
+  },
+  "piedwagtail": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bachstelze_%28motacilla_alba%29_auf_Singwarte_-_Spiekeroog%2C_Nationalpark_nieders%C3%A4chsisches_Wattenmeer.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/0/04/Passer_hemileucus%2C_Motacilla_forwoodi.jpg"
+  },
+  "greywagtail": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Grey_wagtail_at_Tenn%C5%8Dji_Park_in_Osaka%2C_November_2016_-_890.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/6/60/Motacilla_cinerea_-_Grey_Wagtail_XC128136.ogg"
+  },
+  "commonbuzzard": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Buteo_swainsoni_%28Calibas%29.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Buteo_buteo_warning_the_fledglings_7643.ogg"
+  },
+  "treecreeper": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Certhia_familiaris_familiaris_MHNT.ZOO.2010.11.184.29.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/d/de/Certhia_familiaris_song.ogg"
+  },
+  "fieldfare": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Fieldfare_aka_Turdus_pilaris.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/4/41/TurdusPilarisCall.ogg"
+  },
+  "yellowhammer": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Yellowhammer_%28Emberiza_citrinella%29.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Emberiza_citrinella_514.ogg"
+  },
+  "chiffchaff": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Common_Chiffchaff_2025_04_04_01.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/2/25/Phylloscopus_collybita_7029.ogg"
+  },
+  "willowwarbler": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Phylloscopus_trochilus_-_Willow_Warbler%2C_Adana_2017-01-15_05-1.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Phylloscopus_trochilus_2.ogg"
+  },
+  "hobby": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Falco_subbuteo_MHNT.ZOO.2010.11.105.6.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/0/05/The_Ibis_%28IA_ibis641892brit%29.pdf"
+  },
+  "chough": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Pyrrhocorax_pyrrhocorax_erythroramphus_MHNT.ZOO.2010.11.171.6.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/8/89/Chough_%28Pyrrhocorax_pyrrhocorax%29_%28W_PYRRHOCORAX_PYRRHOCORAX_R1_C17%29.ogg"
+  },
+  "twite": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Linaria_flavirostris_MHNT_223_Ecosse.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/1/1d/De-Bergh%C3%A4nfling.ogg"
+  },
+  "skylark": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Skylark_2%2C_Lake_District%2C_England_-_June_2009.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/9/96/Eurasian_Skylark_%28Alauda_arvensis%29_%28W1CDR0001421_BD2%29.ogg"
+  },
+  "meadowpipit": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Anthus_pratensis_MHNT.ZOO.2010.11.2.20.jpg",
+    "audio": "https://upload.wikimedia.org/wikipedia/commons/5/54/Meadow_Pipit_%28Anthus_pratensis%29_%28W1CDR0001526_BD4%29.ogg"
+  }
+}
